@@ -230,7 +230,7 @@ p:empty, figcaption:empty, .project-meta:empty, .card-body p:empty { display: no
 
 .profile p { text-align: center; }
 
-.profile .role { margin: 0 0 18px; color: var(--ink-soft); font-weight: 500; }
+.profile .role { margin: 0 0 18px; color: var(--ink-soft); font-weight: 500; font-size: 0.9rem; white-space: nowrap; }
 
 .contact-list {
   list-style: none;
